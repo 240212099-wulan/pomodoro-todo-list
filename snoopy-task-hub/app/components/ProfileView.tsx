@@ -2,7 +2,7 @@
 import { useState } from "react";
 import type { User } from "../types";
 
-const AVATARS = ["🐶", "🐱", "🐰", "🦊", "🐼"];
+const AVATARS = ["🦢", "🐱", "🐰", "🦊", "🐼"];
 
 export default function ProfileView({ user, onSave }: { user: User; onSave: (u: User) => Promise<void> }) {
   const [name, setName] = useState(user.name);
