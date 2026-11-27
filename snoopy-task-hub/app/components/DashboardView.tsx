@@ -40,11 +40,11 @@ export default function DashboardView({ name, tasks, summary, a, onAdd }: { name
           </div>
         ))}
       </div>
-      <p className="text-center text-sm text-muted">7 hari terakhir: {summary.created_last_7_days} tugas dibuat · {summary.completed_last_7_days} tugas selesai 🐶</p>
+      <p className="text-center text-sm text-muted">7 hari terakhir: {summary.created_last_7_days} tugas dibuat · {summary.completed_last_7_days} tugas selesai 𖹭</p>
       <section>
         <h2 className="mb-3 font-display text-xl font-semibold">Prioritas kamu</h2>
         {active.length === 0 ? (
-          <p className="card text-center text-muted">{a.q ? "Tidak ada tugas yang cocok 🔍" : "Semua beres! Tambah tugas baru untuk mulai 🐶"}</p>
+          <p className="card text-center text-muted">{a.q ? "Tidak ada tugas yang cocok 🔍" : "Semua beres! Tambah tugas baru untuk mulai 𖹭"}</p>
         ) : (
           <ul className="space-y-3">{active.map((t) => <TaskCard key={t.id} t={t} a={a} />)}</ul>
         )}
