@@ -19,7 +19,7 @@ export default function DashboardView({ name, tasks, summary, a, onAdd }: { name
       <div className="flex flex-col gap-4 rounded-[2rem] bg-btn p-6 text-btnink sm:flex-row sm:items-center sm:justify-between sm:p-8">
         <div>
           <h1 className="font-display text-3xl font-semibold">Halo, {name}! 👋</h1>
-          <p className="mt-1 opacity-80">Yuk selesaikan tugas hari ini, satu per satu ☕</p>
+          <p className="mt-1 opacity-80">Yuk selesaikan tugas hari ini dulu ☕</p>
         </div>
         <button onClick={onAdd} className="rounded-2xl bg-card px-5 py-2.5 font-bold text-[#6b4c3b] transition hover:opacity-90 active:scale-95">+ Tambah Tugas Baru</button>
       </div>
@@ -42,7 +42,7 @@ export default function DashboardView({ name, tasks, summary, a, onAdd }: { name
       </div>
       <p className="text-center text-sm text-muted">7 hari terakhir: {summary.created_last_7_days} tugas dibuat · {summary.completed_last_7_days} tugas selesai 🐶</p>
       <section>
-        <h2 className="mb-3 font-display text-xl font-semibold">Prioritas Terdekat</h2>
+        <h2 className="mb-3 font-display text-xl font-semibold">Prioritas kamu</h2>
         {active.length === 0 ? (
           <p className="card text-center text-muted">{a.q ? "Tidak ada tugas yang cocok 🔍" : "Semua beres! Tambah tugas baru untuk mulai 🐶"}</p>
         ) : (
