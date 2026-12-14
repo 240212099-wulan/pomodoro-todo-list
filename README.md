@@ -105,3 +105,6 @@ Password di-hash bcrypt • JWT • tiap query task dibatasi `user_id` pengguna 
 2. Tambah tugas dari Dashboard / My Tasks; centang untuk menandai selesai; pakai kotak cari di atas.
 3. Klik **⏱️ Fokus** pada task, atau buka **Quick Pomodoro**. Sesi yang habis waktunya otomatis tercatat.
 4. Atur durasi timer & mode gelap di **Settings**; ubah nickname/avatar di **Profile**.
+
+
+# nama kelompok: Hanifah, Lulu, Rahma, Wulan
