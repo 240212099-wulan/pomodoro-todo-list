@@ -3,7 +3,7 @@ import { useState } from "react";
 import type { User } from "../types";
 
 const EMOJI_AVATARS = [
-  "🐱", "🐰", "🦊", "🐼", "🐻", "🐨",
+  "👧🏼", "🐰", "🦊", "🐼", "🐻", "🐨",
   "🐯", "🦁", "🐹", "🐸", "🐥", "🦢",
   "🦄", "🐧", "🐙", "🦋", "🐢", "🐳",
   "🐑", "🦦", "🐿️", "🦉", "🐷", "🐮",
@@ -110,7 +110,7 @@ export default function ProfileView({ user, onSave }: { user: User; onSave: (u: 
         </div>
         <button type="submit" disabled={busy} className="btn w-full disabled:opacity-60">{busy ? "Menyimpan…" : "Simpan Profil"}</button>
         {error && <p role="alert" className="text-center text-sm font-semibold text-coral">{error}</p>}
-        {saved && <p className="text-center text-sm text-muted">Profil tersimpan 🐾</p>}
+        {saved && <p className="text-center text-sm text-muted">Profil tersimpan 👧🏼</p>}
       </form>
     </div>
   );
