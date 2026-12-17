@@ -114,5 +114,4 @@ export default function ProfileView({ user, onSave }: { user: User; onSave: (u: 
       </form>
     </div>
   );
-} 
-aku mau temanya jadi spiderman ganti codenya
+}
