@@ -14,7 +14,7 @@ const AVATARS = [...SVG_AVATARS, ...EMOJI_AVATARS];
 
 const Face = () => (
   <>
-    <circle cx="25" cy="80" r="2.6" fill="#4a3b3b" />
+    <circle cx="25" cy="36" r="2.6" fill="#4a3b3b" />
     <circle cx="39" cy="36" r="2.6" fill="#4a3b3b" />
     <ellipse cx="19" cy="41" rx="3.5" ry="2.2" fill="#ffa8b8" opacity=".8" />
     <ellipse cx="45" cy="41" rx="3.5" ry="2.2" fill="#ffa8b8" opacity=".8" />
@@ -43,7 +43,7 @@ export function Avatar({ value, className = "" }: { value: string; className?: s
       )}
       {id === "star" && (
         <>
-          <path d="M32 6 L39 24 L58 25 L43 37 L48 56 L32 45 L16 56 L21 37 L6 25 L25 24 Z" fill="#ffe27a" stroke="#f5c93d" strokeWidth="2" strokeLinejoin="round" />
+          <path d="M32 6 L39 24 L58 25 L43 37 L48 56 L32 45 L16 56 L21 37 L6 25 L25 24 Z" fill="#000000 " stroke="#000000 " strokeWidth="2" strokeLinejoin="round" />
           <g transform="translate(0 2)"><Face /></g>
         </>
       )}
