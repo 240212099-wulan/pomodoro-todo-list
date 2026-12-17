@@ -14,7 +14,7 @@ const AVATARS = [...SVG_AVATARS, ...EMOJI_AVATARS];
 
 const Face = () => (
   <>
-    <circle cx="25" cy="36" r="2.6" fill="#4a3b3b" />
+    <circle cx="25" cy="80" r="2.6" fill="#4a3b3b" />
     <circle cx="39" cy="36" r="2.6" fill="#4a3b3b" />
     <ellipse cx="19" cy="41" rx="3.5" ry="2.2" fill="#ffa8b8" opacity=".8" />
     <ellipse cx="45" cy="41" rx="3.5" ry="2.2" fill="#ffa8b8" opacity=".8" />
